@@ -1,0 +1,105 @@
+:root {
+    --primary-color: #2c3e50;
+    --accent-color: #3498db;
+    --bg-color: #f8f9fa;
+    --text-color: #333333;
+    --card-bg: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.hero-section {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero-section h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+.hero-section p {
+    font-size: 1.2rem;
+    opacity: 0.8;
+}
+
+.content-container {
+    max-width: 800px;
+    margin: -30px auto 40px auto;
+    padding: 0 20px;
+}
+
+.card {
+    background-color: var(--card-bg);
+    padding: 30px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.card h2 {
+    color: var(--primary-color);
+    margin-top: 0;
+}
+
+.card h3 {
+    font-size: 1rem;
+    color: #666;
+    font-weight: normal;
+}
+
+.rsvp-wrapper {
+    margin: 20px 0;
+}
+
+.btn-rsvp {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: white;
+    padding: 10px 25px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.btn-rsvp:hover {
+    background-color: #2980b9;
+}
+
+.closing-text {
+    font-style: italic;
+    color: #555;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 0;
+    font-size: 0.9rem;
+    color: #777;
+}
+
+footer nav a {
+    margin: 0 10px;
+    color: #555;
+    text-decoration: none;
+}
+
+footer nav a:hover {
+    text-decoration: underline;
+}
